@@ -15,7 +15,7 @@ The application consists of:
 
 ## 🏗 Architecture Diagram
 
-![Architecture Diagram](https://github.com/aws-samples/aws-three-tier-web-architecture-workshop/blob/main/application-code/web-tier/src/assets/3TierArchitecture.png)
+![Architecture Diagram](https://github.com/jnvenkataramanan/jnvenkataramanan-aws-three-tier-web-architecture-workshop/blob/main/application-code/web-tier/src/assets/3TierArchitecture.png)
 
 
 ## 🏗 Architecture Flow
